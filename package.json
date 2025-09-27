@@ -1,0 +1,32 @@
+{
+  "name": "video-converter-api",
+  "version": "1.0.0",
+  "description": "A web service where the user can upload a video file and the server converts it to various formats (MP4, WebM, MP3) using Node.js and FFmpeg (child_process.spawn).",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon src/server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/alahyarlou/Video-Converter-API.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/alahyarlou/Video-Converter-API/issues"
+  },
+  "homepage": "https://github.com/alahyarlou/Video-Converter-API#readme",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.2",
+    "express": "^5.1.0",
+    "morgan": "^1.10.1",
+    "multer": "^2.0.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
